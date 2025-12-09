@@ -26,7 +26,9 @@ COPY ./php.ini /usr/local/etc/php/php.ini
 RUN groupadd -g 1000 appuser && \
     useradd -u 1000 -g appuser -m appuser && \
     mkdir -p /data && \
-    chown -R appuser:appuser /data
+    chown -R appuser:appuser /data && \
+    mkdir -p /composer && \
+    chown -R appuser:appuser /composer
 
 USER appuser
 WORKDIR /data

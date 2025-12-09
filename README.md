@@ -117,3 +117,10 @@ export default defineConfig({
   },
 });
 ```
+
+マスター参照command
+docker compose exec db mysql -uudemy123 -ppass123 -D laravel -e "SELECT * FROM products;"
+
+
+ドキュメント
+https://iloveudemy.banana-quantum.com/basic/index.html
